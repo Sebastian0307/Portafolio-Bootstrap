@@ -1,0 +1,25 @@
+body {
+    background: #020314;
+    color: #e8faff;
+}
+
+.borde {
+    border: 1px solid #00f2ff55;
+}
+
+.img {
+    width: 140px;
+    border-radius: 50%;
+    border: 3px solid #00f2ff;
+}
+
+.fotoperfil {
+    width: 160px;
+    border-radius: 16px;
+    border: 3px solid #00f2ff;
+}
+
+.tarjeta:hover {
+    box-shadow: 0 0 14px #00f2ff99;
+    transform: translateY(-5px);
+}
